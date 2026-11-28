@@ -3,7 +3,7 @@
 A fully-featured recreation of Google Chrome's iconic offline dinosaur game for ESP8266/Arduino with SSD1306 OLED display!
 ## 📖 About This Project
 
-> **Note:** This code was AI-generated through collaboration with Claude (Anthropic). I'm sharing it here for the community to enjoy and learn from! Feel free to use, modify, and improve it. All credit for the original Chrome Dino game goes to Google Chrome's team. 🎮
+> **Note:** ENJOY 🎮
 
 ## ✨ Features
 
